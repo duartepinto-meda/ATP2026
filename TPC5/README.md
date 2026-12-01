@@ -13,4 +13,4 @@ O TPC5 consistiu no desenvolvimento em Python de uma aplicação interativa orie
 ## Resultados
 
 * [TPC5.ipynb](https://github.com/user-attachments/files/35685141/TPC5.ipynb)
-* [Gestão.txt](./Gest%C3%A3o.txt)
+* [Gestão.txt](https://github.com/user-attachments/files/35689808/Gestao.txt)
